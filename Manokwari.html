@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manokwari City of Gospel Tour (4D3N) - West Papua Heritage & Coastal Expedition</title>
+    
+    <!-- Google Fonts: Plus Jakarta Sans & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                    },
+                    colors: {
+                        ocean: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            500: '#0284c7',
+                            700: '#0369a1',
+                            800: '#075985',
+                            900: '#0c4a6e',
+                        },
+                        tosca: {
+                            400: '#2dd4bf',
+                            500: '#14b8a6',
+                            600: '#0d9488',
+                            700: '#0f766e',
+                        },
+                        sand: {
+                            50: '#fefce8',
+                            100: '#fef9c3',
+                            400: '#facc15',
+                            500: '#eab308',
+                            600: '#ca8a04',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-tosca-500 selection:text-white">
+
+    <!-- ==================== HEADER & NAVIGATION ==================== -->
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-ocean-900/95 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Brand Logo -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-tosca-400 to-ocean-500 flex items-center justify-center text-white shadow-lg group-hover:scale-105 transition-transform">
+                        <i class="fa-solid fa-compass text-xl"></i>
+                    </div>
+                    <div>
+                        <span class="font-serif text-xl font-bold text-white tracking-wide block leading-none">Manokwari<span class="text-sand-400">Tour</span></span>
+                        <span class="text-[11px] uppercase tracking-widest text-tosca-400 font-semibold">City of Gospel &bull; 4D3N</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center gap-8" aria-label="Main Navigation">
+                    <a href="#home" class="text-sm font-medium text-white/90 hover:text-sand-400 transition-colors">Home</a>
+                    <a href="#destinations" class="text-sm font-medium text-white/90 hover:text-sand-400 transition-colors">Destinations</a>
+                    <a href="#inclusions" class="text-sm font-medium text-white/90 hover:text-sand-400 transition-colors">Package Details</a>
+                    <a href="#booking" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-sand-500 to-amber-500 hover:from-sand-400 hover:to-amber-400 text-ocean-900 font-bold text-sm shadow-md hover:shadow-sand-500/25 transition-all transform hover:-translate-y-0.5">
+                        Book Tour ($1,200)
+                    </a>
+                </nav>
+
+                <!-- Mobile Hamburger Button -->
+                <button id="mobile-menu-btn" type="button" class="md:hidden p-2.5 rounded-xl text-white hover:bg-white/10 focus:outline-none transition-colors" aria-label="Open Menu">
+                    <i class="fa-solid fa-bars text-xl" id="menu-icon"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden md:hidden bg-ocean-900 border-t border-white/10 px-4 pt-2 pb-6 space-y-2 shadow-2xl">
+            <a href="#home" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-white/10 hover:text-sand-400 transition-colors">Home</a>
+            <a href="#destinations" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-white/10 hover:text-sand-400 transition-colors">Destinations &amp; Attractions</a>
+            <a href="#inclusions" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-white hover:bg-white/10 hover:text-sand-400 transition-colors">Inclusions &amp; Exclusions</a>
+            <div class="pt-2">
+                <a href="#booking" class="mobile-link block w-full text-center px-5 py-3 rounded-xl bg-sand-500 text-ocean-900 font-bold shadow-md">
+                    Reserve Tour &bull; $1,200 USD / Person
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ==================== HERO SECTION ==================== -->
+        <section id="home" class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden bg-ocean-900">
+            <!-- Local Uploaded Hero Image with Graceful CSS Gradient Fallback -->
+            <img src="Amban Beach sunset.jpeg" 
+                 onerror="this.style.display='none';"
+                 alt="Golden sunset over Amban Beach in Manokwari, West Papua" 
+                 class="absolute inset-0 w-full h-full object-cover object-center">
+            
+            <!-- Tropical Overlay Gradient -->
+            <div class="absolute inset-0 bg-gradient-to-b from-ocean-900/80 via-ocean-900/60 to-slate-900/95"></div>
+
+            <!-- Hero Content -->
+            <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white py-16">
+                <div class="inline-flex flex-wrap items-center justify-center gap-2 px-4 py-2 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-tosca-400 text-xs sm:text-sm font-semibold tracking-wider uppercase mb-6">
+                    <i class="fa-solid fa-plane-arrival text-sand-400"></i>
+                    <span>Meeting Point: Rendani Airport &bull; Manokwari, West Papua</span>
+                </div>
+                
+                <h1 class="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-tight mb-6 drop-shadow-lg">
+                    Manokwari <span class="text-transparent bg-clip-text bg-gradient-to-r from-tosca-400 via-teal-200 to-sand-400">City of Gospel</span> Tour (4D3N)
+                </h1>
+                
+                <p class="max-w-2xl mx-auto text-base sm:text-lg md:text-xl text-slate-200 leading-relaxed mb-10 font-normal">
+                    Experience a meaningful 4-day, 3-night cultural, historical, and coastal journey across West Papua—from the sacred shores of Mansinam Island to golden sunsets at Amban Beach and panoramic city lights.
+                </p>
+
+                <!-- Primary CTA Buttons -->
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a href="#booking" class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-gradient-to-r from-sand-500 to-amber-500 hover:from-sand-400 hover:to-amber-400 text-ocean-900 font-extrabold text-base shadow-xl shadow-sand-500/25 transition-all transform hover:-translate-y-1 flex items-center justify-center gap-2">
+                        <span>Book Now &bull; $1,200 USD / Person</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="#destinations" class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/30 text-white font-semibold text-base transition-all flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-map-location-dot text-tosca-400"></i>
+                        <span>Explore Tour Spots</span>
+                    </a>
+                </div>
+
+                <!-- Key Tour Highlights Bar -->
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6 max-w-4xl mx-auto mt-16 pt-8 border-t border-white/15">
+                    <div class="bg-white/5 backdrop-blur-sm rounded-2xl p-4 border border-white/10">
+                        <p class="font-serif text-xl sm:text-2xl font-bold text-sand-400">$1,200 USD</p>
+                        <p class="text-xs text-slate-300 mt-1">All-Inclusive / Person</p>
+                    </div>
+                    <div class="bg-white/5 backdrop-blur-sm rounded-2xl p-4 border border-white/10">
+                        <p class="font-serif text-xl sm:text-2xl font-bold text-tosca-400">4D3N</p>
+                        <p class="text-xs text-slate-300 mt-1">Swiss-Belhotel Stay</p>
+                    </div>
+                    <div class="bg-white/5 backdrop-blur-sm rounded-2xl p-4 border border-white/10">
+                        <p class="font-serif text-xl sm:text-2xl font-bold text-white">9+ Spots</p>
+                        <p class="text-xs text-slate-300 mt-1">Heritage, Beach &amp; Culture</p>
+                    </div>
+                    <div class="bg-white/5 backdrop-blur-sm rounded-2xl p-4 border border-white/10">
+                        <p class="font-serif text-xl sm:text-2xl font-bold text-sand-400">Full Board</p>
+                        <p class="text-xs text-slate-300 mt-1">Meals, Boat &amp; Guides</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== DESTINATIONS & ATTRACTIONS ==================== -->
+        <section id="destinations" class="py-20 sm:py-28 bg-slate-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Section Header -->
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <span class="text-tosca-600 font-bold text-sm uppercase tracking-widest">Curated Itinerary Highlights</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-ocean-900 mt-2 mb-4">
+                        Iconic Destinations &amp; Experiences
+                    </h2>
+                    <p class="text-slate-600 text-base sm:text-lg">
+                        Every entry fee, speedboat crossing, and local guide is arranged so you can immerse yourself fully in Manokwari's heritage and natural beauty.
+                    </p>
+                </div>
+
+                <!-- 4 Featured Destination Cards using the 4 Uploaded Photos -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                    
+                    <!-- Card 1: Mansinam Island & White Sand Beach -->
+                    <article class="group bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-slate-100 flex flex-col hover:-translate-y-2">
+                        <div class="relative h-64 overflow-hidden bg-gradient-to-br from-ocean-800 to-tosca-600">
+                            <img src="Amban Beach sunset.jpeg" 
+                                 onerror="this.style.display='none';"
+                                 alt="Coastal horizon of Mansinam Island and White Sand Beach" 
+                                 class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-ocean-900/60 via-transparent to-transparent"></div>
+                            <div class="absolute top-4 left-4">
+                                <span class="px-3 py-1 rounded-full bg-ocean-900/85 backdrop-blur-sm text-sand-400 text-xs font-semibold">
+                                    Heritage &amp; Island Tour
+                                </span>
+                            </div>
+                        </div>
+                        <div class="p-6 flex-1 flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between text-xs text-slate-500 mb-2">
+                                    <span><i class="fa-solid fa-ship text-tosca-600 mr-1"></i> Speedboat Crossing</span>
+                                    <span class="text-tosca-700 font-bold">Included</span>
+                                </div>
+                                <h3 class="font-serif text-xl font-bold text-ocean-900 mb-2 group-hover:text-tosca-600 transition-colors">
+                                    Mansinam Island &amp; White Sand Beach
+                                </h3>
+                                <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                                    Visit the historic Landing Monument, Mansinam Museum, and the towering Jesus Christ Statue, paired with tranquil time at White Sand Beach (Pantai Pasir Putih).
+                                </p>
+                            </div>
+                            <div class="pt-3 border-t border-slate-100 text-xs font-semibold text-ocean-700 flex items-center justify-between">
+                                <span>Local Mansinam Guide Included</span>
+                                <i class="fa-solid fa-circle-check text-tosca-500"></i>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Card 2: Amban Beach Sunset & Bonfire -->
+                    <article class="group bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-slate-100 flex flex-col hover:-translate-y-2">
+                        <div class="relative h-64 overflow-hidden bg-gradient-to-br from-amber-800 to-ocean-900">
+                            <img src="Amban Beach sunset with fire.jpeg" 
+                                 onerror="this.style.display='none';"
+                                 alt="Warm bonfire by the ocean during sunset at Amban Beach" 
+                                 class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-ocean-900/60 via-transparent to-transparent"></div>
+                            <div class="absolute top-4 left-4">
+                                <span class="px-3 py-1 rounded-full bg-amber-600/90 backdrop-blur-sm text-white text-xs font-semibold">
+                                    Sunset &amp; Beach Bonfire
+                                </span>
+                            </div>
+                        </div>
+                        <div class="p-6 flex-1 flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between text-xs text-slate-500 mb-2">
+                                    <span><i class="fa-solid fa-fire text-amber-500 mr-1"></i> Amban Coastline</span>
+                                    <span class="text-tosca-700 font-bold">Included</span>
+                                </div>
+                                <h3 class="font-serif text-xl font-bold text-ocean-900 mb-2 group-hover:text-tosca-600 transition-colors">
+                                    Amban Beach Sunset
+                                </h3>
+                                <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                                    Unwind along the Pacific shore of Amban Beach as dusk paints the sky in amber hues, complete with a cozy beachside bonfire experience.
+                                </p>
+                            </div>
+                            <div class="pt-3 border-t border-slate-100 text-xs font-semibold text-ocean-700 flex items-center justify-between">
+                                <span>Spot Entry &amp; Refreshments</span>
+                                <i class="fa-solid fa-circle-check text-tosca-500"></i>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Card 3: Cultural Welcome, Culinary & Fruit Hunting -->
+                    <article class="group bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-slate-100 flex flex-col hover:-translate-y-2">
+                        <div class="relative h-64 overflow-hidden bg-gradient-to-br from-rose-900 to-ocean-900">
+                            <img src="papeda.jpeg" 
+                                 onerror="this.style.display='none';"
+                                 alt="Dramatic red and orange twilight clouds over Manokwari" 
+                                 class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-ocean-900/60 via-transparent to-transparent"></div>
+                            <div class="absolute top-4 left-4">
+                                <span class="px-3 py-1 rounded-full bg-tosca-700/90 backdrop-blur-sm text-white text-xs font-semibold">
+                                    Culture &amp; Gastronomy
+                                </span>
+                            </div>
+                        </div>
+                        <div class="p-6 flex-1 flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between text-xs text-slate-500 mb-2">
+                                    <span><i class="fa-solid fa-drum text-tosca-600 mr-1"></i> Authentic Papua</span>
+                                    <span class="text-tosca-700 font-bold">Included</span>
+                                </div>
+                                <h3 class="font-serif text-xl font-bold text-ocean-900 mb-2 group-hover:text-tosca-600 transition-colors">
+                                    Traditional Dance &amp; Culinary Hunting
+                                </h3>
+                                <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                                    Be greeted by an authentic Traditional Welcoming Dance, explore the WWII Japanese Monument (Tugu Jepang), and enjoy Traditional Culinary &amp; Tropical Fruit Hunting.
+                                </p>
+                            </div>
+                            <div class="pt-3 border-t border-slate-100 text-xs font-semibold text-ocean-700 flex items-center justify-between">
+                                <span>Full Cultural Immersion</span>
+                                <i class="fa-solid fa-circle-check text-tosca-500"></i>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Card 4: Citylight View of Manokwari "Kota Injil" -->
+                    <article class="group bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-slate-100 flex flex-col hover:-translate-y-2">
+                        <div class="relative h-64 overflow-hidden bg-gradient-to-br from-slate-900 to-ocean-900">
+                            <img src="Citylight.jpeg" 
+                                 onerror="this.style.display='none';"
+                                 alt="Sparkling night city lights of Manokwari City of Gospel" 
+                                 class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-ocean-900/60 via-transparent to-transparent"></div>
+                            <div class="absolute top-4 left-4">
+                                <span class="px-3 py-1 rounded-full bg-ocean-800/90 backdrop-blur-sm text-tosca-400 text-xs font-semibold">
+                                    Evening Panorama
+                                </span>
+                            </div>
+                        </div>
+                        <div class="p-6 flex-1 flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between text-xs text-slate-500 mb-2">
+                                    <span><i class="fa-solid fa-moon text-sand-500 mr-1"></i> Manokwari Hills</span>
+                                    <span class="text-tosca-700 font-bold">Included</span>
+                                </div>
+                                <h3 class="font-serif text-xl font-bold text-ocean-900 mb-2 group-hover:text-tosca-600 transition-colors">
+                                    Citylight View "Kota Injil"
+                                </h3>
+                                <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                                    Take in a serene hilltop overlook of Manokwari—affectionately known as Kota Injil (City of Gospel)—glimmering beneath the night sky.
+                                </p>
+                            </div>
+                            <div class="pt-3 border-t border-slate-100 text-xs font-semibold text-ocean-700 flex items-center justify-between">
+                                <span>Evening Scenic Transfer</span>
+                                <i class="fa-solid fa-circle-check text-tosca-500"></i>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+
+                <!-- Complete Spot & Experience Checklist Strip -->
+                <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-slate-200/80">
+                    <h3 class="font-serif text-xl font-bold text-ocean-900 mb-4 flex items-center gap-2">
+                        <i class="fa-solid fa-map-pin text-tosca-600"></i>
+                        <span>All Covered Sites &amp; Attractions in Your Itinerary</span>
+                    </h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 text-sm text-slate-700">
+                        <div class="flex items-center gap-2.5 bg-slate-50 px-3.5 py-2.5 rounded-xl">
+                            <i class="fa-solid fa-landmark text-ocean-700"></i>
+                            <span>Tugu Jepang (Historical)</span>
+                        </div>
+                        <div class="flex items-center gap-2.5 bg-slate-50 px-3.5 py-2.5 rounded-xl">
+                            <i class="fa-solid fa-umbrella-beach text-tosca-600"></i>
+                            <span>White Sand Beach</span>
+                        </div>
+                        <div class="flex items-center gap-2.5 bg-slate-50 px-3.5 py-2.5 rounded-xl">
+                            <i class="fa-solid fa-sun text-amber-500"></i>
+                            <span>Sunset Amban Beach</span>
+                        </div>
+                        <div class="flex items-center gap-2.5 bg-slate-50 px-3.5 py-2.5 rounded-xl">
+                            <i class="fa-solid fa-city text-ocean-700"></i>
+                            <span>Citylight View Kota Injil</span>
+                        </div>
+                        <div class="flex items-center gap-2.5 bg-slate-50 px-3.5 py-2.5 rounded-xl">
+                            <i class="fa-solid fa-monument text-tosca-600"></i>
+                            <span>Mansinam Landing Monument</span>
+                        </div>
+                        <div class="flex items-center gap-2.5 bg-slate-50 px-3.5 py-2.5 rounded-xl">
+                            <i class="fa-solid fa-building-columns text-ocean-700"></i>
+                            <span>Mansinam Museum</span>
+                        </div>
+                        <div class="flex items-center gap-2.5 bg-slate-50 px-3.5 py-2.5 rounded-xl">
+                            <i class="fa-solid fa-cross text-amber-600"></i>
+                            <span>Jesus Christ Statue</span>
+                        </div>
+                        <div class="flex items-center gap-2.5 bg-slate-50 px-3.5 py-2.5 rounded-xl">
+                            <i class="fa-solid fa-utensils text-tosca-600"></i>
+                            <span>Traditional Culinary Hunting</span>
+                        </div>
+                        <div class="flex items-center gap-2.5 bg-slate-50 px-3.5 py-2.5 rounded-xl">
+                            <i class="fa-solid fa-lemon text-amber-500"></i>
+                            <span>Tropical Fruit Hunting</span>
+                        </div>
+                        <div class="flex items-center gap-2.5 bg-slate-50 px-3.5 py-2.5 rounded-xl">
+                            <i class="fa-solid fa-people-group text-ocean-700"></i>
+                            <span>Traditional Welcoming Dance</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== PACKAGE INCLUSIONS & EXCLUSIONS ==================== -->
+        <section id="inclusions" class="py-20 sm:py-28 bg-gradient-to-b from-ocean-900 to-ocean-800 text-white relative overflow-hidden">
+            <!-- Decorative Glow -->
+            <div class="absolute top-0 right-0 w-96 h-96 bg-tosca-500/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2 pointer-events-none"></div>
+            <div class="absolute bottom-0 left-0 w-96 h-96 bg-sand-500/10 rounded-full blur-3xl translate-y-1/2 -translate-x-1/2 pointer-events-none"></div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <!-- Section Header -->
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <span class="text-sand-400 font-bold text-sm uppercase tracking-widest">All-Inclusive Comfort</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-white mt-2 mb-4">
+                        Package Inclusions &amp; Exclusions
+                    </h2>
+                    <p class="text-ocean-100 text-base sm:text-lg">
+                        Designed for seamless travel from the moment you land at Rendani Airport—featuring 4 nights at Swiss-Belhotel Manokwari, private boat charters, and dedicated local guides.
+                    </p>
+                </div>
+
+                <!-- Side-by-Side Inclusions & Exclusions -->
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+                    
+                    <!-- What's Included (7 Columns) -->
+                    <div class="lg:col-span-7 bg-white/10 backdrop-blur-md border border-tosca-400/40 rounded-3xl p-8 sm:p-10 shadow-xl">
+                        <div class="flex items-center justify-between pb-6 mb-6 border-b border-white/15">
+                            <div class="flex items-center gap-3">
+                                <div class="w-11 h-11 rounded-2xl bg-tosca-500/20 text-tosca-400 flex items-center justify-center text-xl">
+                                    <i class="fa-solid fa-circle-check"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-serif text-2xl font-bold text-white">What's Included</h3>
+                                    <p class="text-xs text-ocean-100">Covered in your $1,200 USD per person package</p>
+                                </div>
+                            </div>
+                            <span class="hidden sm:inline-block px-3 py-1 rounded-full bg-tosca-500/20 text-tosca-300 text-xs font-bold uppercase">
+                                All-Inclusive
+                            </span>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm text-ocean-50">
+                            <div class="flex items-start gap-3 bg-white/5 p-3.5 rounded-2xl">
+                                <i class="fa-solid fa-check text-tosca-400 mt-1"></i>
+                                <span><strong>All Transportation:</strong> Rendani Airport pick-up/drop-off, daily private car, speed boat &amp; island transport</span>
+                            </div>
+                            <div class="flex items-start gap-3 bg-white/5 p-3.5 rounded-2xl">
+                                <i class="fa-solid fa-check text-tosca-400 mt-1"></i>
+                                <span><strong>Hotel Accommodation:</strong> 4 Nights stay at Swiss-Belhotel Manokwari</span>
+                            </div>
+                            <div class="flex items-start gap-3 bg-white/5 p-3.5 rounded-2xl">
+                                <i class="fa-solid fa-check text-tosca-400 mt-1"></i>
+                                <span><strong>Full Board Meals:</strong> Daily lunch, dinner, mineral water &amp; curated snacks</span>
+                            </div>
+                            <div class="flex items-start gap-3 bg-white/5 p-3.5 rounded-2xl">
+                                <i class="fa-solid fa-check text-tosca-400 mt-1"></i>
+                                <span><strong>All Spot Entry Fees:</strong> Complete access to every listed historical &amp; coastal site</span>
+                            </div>
+                            <div class="flex items-start gap-3 bg-white/5 p-3.5 rounded-2xl">
+                                <i class="fa-solid fa-check text-tosca-400 mt-1"></i>
+                                <span><strong>Traditional Welcoming Dance:</strong> Authentic cultural reception performance</span>
+                            </div>
+                            <div class="flex items-start gap-3 bg-white/5 p-3.5 rounded-2xl">
+                                <i class="fa-solid fa-check text-tosca-400 mt-1"></i>
+                                <span><strong>Culinary &amp; Fruit Hunting:</strong> Local Papuan dishes, tropical fruits &amp; traditional betel nut tasting</span>
+                            </div>
+                            <div class="flex items-start gap-3 bg-white/5 p-3.5 rounded-2xl">
+                                <i class="fa-solid fa-check text-tosca-400 mt-1"></i>
+                                <span><strong>Best Tour &amp; Local Guides:</strong> Dedicated 4-day lead guide plus Mansinam Island specialist</span>
+                            </div>
+                            <div class="flex items-start gap-3 bg-white/5 p-3.5 rounded-2xl">
+                                <i class="fa-solid fa-check text-tosca-400 mt-1"></i>
+                                <span><strong>Porter &amp; Health Insurance:</strong> Luggage assistance and travel health coverage</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- What's Excluded & Package Summary Card (5 Columns) -->
+                    <div class="lg:col-span-5 flex flex-col gap-8">
+                        <!-- Exclusions Box -->
+                        <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-3xl p-8 flex-1">
+                            <div class="flex items-center gap-3 pb-5 mb-5 border-b border-white/15">
+                                <div class="w-11 h-11 rounded-2xl bg-amber-500/20 text-sand-400 flex items-center justify-center text-xl">
+                                    <i class="fa-solid fa-circle-info"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-serif text-2xl font-bold text-white">What's Excluded</h3>
+                                    <p class="text-xs text-ocean-100">Items not covered in the package rate</p>
+                                </div>
+                            </div>
+
+                            <ul class="space-y-4 text-sm text-ocean-50">
+                                <li class="flex items-start gap-3 bg-white/5 p-4 rounded-2xl">
+                                    <i class="fa-solid fa-plane-departure text-sand-400 mt-1"></i>
+                                    <div>
+                                        <span class="font-bold text-white block">International &amp; Domestic Flights</span>
+                                        <span class="text-xs text-ocean-100">Airfare to and from Rendani Airport (MKW), Manokwari</span>
+                                    </div>
+                                </li>
+                                <li class="flex items-start gap-3 bg-white/5 p-4 rounded-2xl">
+                                    <i class="fa-solid fa-hotel text-sand-400 mt-1"></i>
+                                    <div>
+                                        <span class="font-bold text-white block">Accommodation in Sorong</span>
+                                        <span class="text-xs text-ocean-100">Any transit hotel stays outside Manokwari</span>
+                                    </div>
+                                </li>
+                                <li class="flex items-start gap-3 bg-white/5 p-4 rounded-2xl">
+                                    <i class="fa-solid fa-bag-shopping text-sand-400 mt-1"></i>
+                                    <div>
+                                        <span class="font-bold text-white block">Personal Needs &amp; Expenses</span>
+                                        <span class="text-xs text-ocean-100">Souvenirs, laundry, and personal incidental purchases</span>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Quick Price Highlight Box -->
+                        <div class="bg-gradient-to-br from-tosca-600/50 to-ocean-900 border-2 border-sand-400 rounded-3xl p-8 shadow-xl">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-xs font-bold uppercase tracking-wider text-sand-400">Official Package Rate</span>
+                                <span class="px-2.5 py-0.5 rounded-full bg-sand-400 text-ocean-900 text-[11px] font-extrabold">4D3N</span>
+                            </div>
+                            <div class="flex items-baseline gap-2 mb-3">
+                                <span class="font-serif text-4xl font-bold text-white">$1,200</span>
+                                <span class="text-sm text-ocean-100 font-medium">USD / person</span>
+                            </div>
+                            <p class="text-xs text-ocean-100 mb-6">
+                                Meeting Point: <strong class="text-white">Rendani Airport (Bandara Rendani)</strong>. Ready for private individuals, families, and church or heritage groups.
+                            </p>
+                            <a href="#booking" class="block w-full py-3.5 px-6 rounded-xl bg-gradient-to-r from-sand-500 to-amber-500 hover:from-sand-400 hover:to-amber-400 text-ocean-900 font-extrabold text-sm text-center shadow-lg transition-all">
+                                Proceed to Reservation
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== BOOKING FORM & INTERACTIVE CALCULATOR ==================== -->
+        <section id="booking" class="py-20 sm:py-28 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="bg-gradient-to-br from-ocean-900 via-ocean-800 to-tosca-700 rounded-3xl shadow-2xl overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+                    
+                    <!-- Left Column: Tour Summary & Live USD Calculator -->
+                    <div class="lg:col-span-5 p-8 sm:p-12 text-white flex flex-col justify-between bg-ocean-900/45">
+                        <div>
+                            <span class="inline-block px-3 py-1 rounded-full bg-sand-400/20 text-sand-400 text-xs font-bold uppercase tracking-wider mb-4">
+                                Instant Package Estimate
+                            </span>
+                            <h2 class="font-serif text-3xl sm:text-4xl font-bold mb-4">
+                                Reserve Your Manokwari Tour
+                            </h2>
+                            <p class="text-ocean-100 text-sm sm:text-base leading-relaxed mb-8">
+                                Complete the reservation form to lock in your travel dates. Our Manokwari hospitality team will confirm your itinerary and airport pick-up details.
+                            </p>
+
+                            <!-- Live USD Price Calculator Card -->
+                            <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-6 mb-8">
+                                <div class="flex items-center justify-between text-sm text-ocean-100 mb-2">
+                                    <span>Package Rate</span>
+                                    <span class="font-bold text-white">$1,200 USD / guest</span>
+                                </div>
+                                <div class="flex items-center justify-between text-sm text-ocean-100 pb-4 mb-4 border-b border-white/15">
+                                    <span>Selected Guests</span>
+                                    <span id="calc-guests-label" class="font-bold text-tosca-400">2 Guests</span>
+                                </div>
+                                <div class="flex items-baseline justify-between">
+                                    <span class="text-sm font-semibold uppercase tracking-wider text-sand-400">Estimated Total</span>
+                                    <span id="calc-total-usd" class="font-serif text-3xl font-bold text-white">$2,400 USD</span>
+                                </div>
+                            </div>
+
+                            <!-- Contact Information -->
+                            <div class="space-y-4">
+                                <div class="flex items-start gap-3.5">
+                                    <div class="w-9 h-9 rounded-xl bg-white/10 flex items-center justify-center text-sand-400 shrink-0">
+                                        <i class="fa-solid fa-plane-arrival"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold text-sm">Meeting Point</h4>
+                                        <p class="text-xs text-ocean-100 mt-0.5">Rendani Airport (MKW), Manokwari, West Papua</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start gap-3.5">
+                                    <div class="w-9 h-9 rounded-xl bg-white/10 flex items-center justify-center text-tosca-400 shrink-0">
+                                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold text-sm">24/7 Tour Desk</h4>
+                                        <p class="text-xs text-ocean-100 mt-0.5">+62 813-4337-2316 &bull; tours@manokwarigospeltour.com</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-10 pt-6 border-t border-white/15">
+                            <p class="text-xs text-ocean-100">
+                                <i class="fa-solid fa-shield-halved text-tosca-400 mr-1.5"></i>
+                                Includes 4 nights at Swiss-Belhotel Manokwari, all transfers, meals, guides &amp; health insurance.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Reservation Form -->
+                    <div class="lg:col-span-7 p-8 sm:p-12 bg-white">
+                        <form id="booking-form" class="space-y-5">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="full-name" class="block text-sm font-semibold text-slate-700 mb-1.5">Full Name *</label>
+                                    <input type="text" id="full-name" name="full-name" required placeholder="e.g., Sarah Jenkins"
+                                           class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-tosca-500 focus:ring-2 focus:ring-tosca-500/20 outline-none transition-all text-sm">
+                                </div>
+                                <div>
+                                    <label for="email-phone" class="block text-sm font-semibold text-slate-700 mb-1.5">Email or WhatsApp Number *</label>
+                                    <input type="text" id="email-phone" name="email-phone" required placeholder="e.g., sarah@email.com / +1 555-0192"
+                                           class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-tosca-500 focus:ring-2 focus:ring-tosca-500/20 outline-none transition-all text-sm">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="arrival-date" class="block text-sm font-semibold text-slate-700 mb-1.5">Arrival Date at Rendani Airport *</label>
+                                    <input type="date" id="arrival-date" name="arrival-date" required
+                                           class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-tosca-500 focus:ring-2 focus:ring-tosca-500/20 outline-none transition-all text-sm">
+                                </div>
+                                <div>
+                                    <label for="guest-count" class="block text-sm font-semibold text-slate-700 mb-1.5">Number of Guests *</label>
+                                    <input type="number" id="guest-count" name="guest-count" min="1" max="50" value="2" required
+                                           class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-tosca-500 focus:ring-2 focus:ring-tosca-500/20 outline-none transition-all text-sm">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="notes" class="block text-sm font-semibold text-slate-700 mb-1.5">Flight Details or Special Requests (Optional)</label>
+                                <textarea id="notes" name="notes" rows="3" placeholder="Share your arrival flight number at Rendani Airport, dietary preferences, or rooming requests at Swiss-Belhotel..."
+                                          class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-tosca-500 focus:ring-2 focus:ring-tosca-500/20 outline-none transition-all text-sm"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full py-4 px-6 rounded-xl bg-gradient-to-r from-ocean-700 to-tosca-600 hover:from-ocean-600 hover:to-tosca-500 text-white font-bold text-base shadow-lg shadow-tosca-600/25 transition-all transform hover:-translate-y-0.5 flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-paper-plane"></i>
+                                <span>Submit Tour Reservation</span>
+                            </button>
+                        </form>
+
+                        <!-- Inline Confirmation Banner (No alert()) -->
+                        <div id="form-feedback" class="hidden mt-6 p-5 rounded-2xl bg-tosca-50 border border-tosca-200 text-tosca-900">
+                            <div class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-tosca-600 text-xl mt-0.5"></i>
+                                <div>
+                                    <h4 class="font-bold text-sm">Reservation Request Received!</h4>
+                                    <p id="feedback-text" class="text-xs sm:text-sm text-slate-700 mt-1 leading-relaxed"></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-slate-900 text-slate-300 pt-16 pb-8 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-12 border-b border-slate-800">
+                <!-- Brand -->
+                <div>
+                    <a href="#" class="flex items-center gap-3 mb-4">
+                        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-tosca-400 to-ocean-500 flex items-center justify-center text-white">
+                            <i class="fa-solid fa-compass"></i>
+                        </div>
+                        <span class="font-serif text-xl font-bold text-white">Manokwari<span class="text-sand-400">Tour</span></span>
+                    </a>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Official 4D3N cultural, historical, and coastal tour experience in Manokwari—the City of Gospel in West Papua, Indonesia.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-bold text-white text-sm uppercase tracking-wider mb-4">Quick Navigation</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#home" class="hover:text-tosca-400 transition-colors">Home</a></li>
+                        <li><a href="#destinations" class="hover:text-tosca-400 transition-colors">Destinations &amp; Attractions</a></li>
+                        <li><a href="#inclusions" class="hover:text-tosca-400 transition-colors">Inclusions &amp; Exclusions</a></li>
+                        <li><a href="#booking" class="hover:text-tosca-400 transition-colors">Book Tour ($1,200 USD)</a></li>
+                    </ul>
+                </div>
+
+                <!-- Key Tour Info -->
+                <div>
+                    <h4 class="font-bold text-white text-sm uppercase tracking-wider mb-4">Tour Summary</h4>
+                    <ul class="space-y-2 text-sm text-slate-400">
+                        <li><strong class="text-slate-200">Duration:</strong> 4 Days / 3 Nights</li>
+                        <li><strong class="text-slate-200">Meeting Point:</strong> Rendani Airport (MKW)</li>
+                        <li><strong class="text-slate-200">Hotel:</strong> Swiss-Belhotel Manokwari</li>
+                        <li><strong class="text-slate-200">Rate:</strong> $1,200 USD per person</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4">
+                <p>&copy; 2026 Manokwari City of Gospel Tour. All rights reserved.</p>
+                <p>West Papua, Indonesia.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== INTERACTIVE JAVASCRIPT ==================== -->
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            if (mobileMenu.classList.contains('hidden')) {
+                menuIcon.classList.remove('fa-xmark');
+                menuIcon.classList.add('fa-bars');
+            } else {
+                menuIcon.classList.remove('fa-bars');
+                menuIcon.classList.add('fa-xmark');
+            }
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuIcon.classList.remove('fa-xmark');
+                menuIcon.classList.add('fa-bars');
+            });
+        });
+
+        // Interactive USD Package Calculator ($1,200 USD per person)
+        const PACKAGE_PRICE_USD = 1200;
+        const guestCountInput = document.getElementById('guest-count');
+        const calcGuestsLabel = document.getElementById('calc-guests-label');
+        const calcTotalUsd = document.getElementById('calc-total-usd');
+
+        function updatePackageCalculator() {
+            const guests = Math.max(1, parseInt(guestCountInput.value, 10) || 1);
+            const totalUsd = guests * PACKAGE_PRICE_USD;
+            calcGuestsLabel.textContent = guests === 1 ? '1 Guest' : `${guests} Guests`;
+            calcTotalUsd.textContent = `$${totalUsd.toLocaleString('en-US')} USD`;
+        }
+
+        guestCountInput.addEventListener('input', updatePackageCalculator);
+        updatePackageCalculator();
+
+        // Inline Reservation Form Submission (No alert())
+        const bookingForm = document.getElementById('booking-form');
+        const formFeedback = document.getElementById('form-feedback');
+        const feedbackText = document.getElementById('feedback-text');
+
+        bookingForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const fullName = document.getElementById('full-name').value.trim();
+            const arrivalDate = document.getElementById('arrival-date').value;
+            const guests = Math.max(1, parseInt(guestCountInput.value, 10) || 1);
+            const totalUsd = (guests * PACKAGE_PRICE_USD).toLocaleString('en-US');
+
+            feedbackText.textContent = `Thank you, ${fullName}! Your reservation request for the Manokwari City of Gospel Tour (4D3N) for ${guests} ${guests === 1 ? 'guest' : 'guests'} (Estimated Total: $${totalUsd} USD) arriving on ${arrivalDate} at Rendani Airport has been received. Our tour coordinator will reach out shortly with confirmation details.`;
+            
+            formFeedback.classList.remove('hidden');
+            bookingForm.reset();
+            guestCountInput.value = 2;
+            updatePackageCalculator();
+        });
+    </script>
+</body>
+</html>
